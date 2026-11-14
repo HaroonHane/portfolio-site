@@ -258,7 +258,7 @@ function SidebarContent({
       <div className="flex flex-col items-center p-6 border-b border-border/40">
         <div className="h-24 w-24 rounded-full bg-primary/20 mb-4 overflow-hidden shadow-lg">
           <Image
-            src="/images/profile.jpg"
+            src="/images/profile.jpeg"
             alt="Haroon Aawan"
             width={96}
             height={96}
